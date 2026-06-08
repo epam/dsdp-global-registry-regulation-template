@@ -1,0 +1,544 @@
+{
+    "tags": [],
+    "is_archived": false,
+    "updated_at": "2021-08-16T10:57:09.005Z",
+    "is_favorite": false,
+    "user": {
+        "auth_type": "password",
+        "is_disabled": false,
+        "updated_at": "2021-08-16T11:34:07.252Z",
+        "profile_image_url": "https://www.gravatar.com/avatar/6ad193f57f79ac444c3621370da955e9?s=40&d=identicon",
+        "is_invitation_pending": false,
+        "groups": [
+            1,
+            2,
+            3
+        ],
+        "id": 1,
+        "name": "redash-admin",
+        "created_at": "2021-08-13T13:39:43.984Z",
+        "disabled_at": null,
+        "is_email_verified": true,
+        "active_at": "2021-08-16T11:34:02Z",
+        "email": "user@mail.com"
+    },
+    "layout": [],
+    "is_draft": false,
+    "id": 2,
+    "can_edit": true,
+    "user_id": 1,
+    "name": "User activity log",
+    "created_at": "2021-08-16T10:04:17.207Z",
+    "slug": "-_1",
+    "version": 3,
+    "widgets": [
+        {
+            "visualization": {
+                "description": "",
+                "created_at": "2021-08-16T10:04:17.249Z",
+                "updated_at": "2021-08-16T10:57:43.914Z",
+                "id": 6,
+                "query": {
+                    "user": {
+                        "auth_type": "password",
+                        "is_disabled": false,
+                        "updated_at": "2021-08-16T11:34:07.252Z",
+                        "profile_image_url": "https://www.gravatar.com/avatar/6ad193f57f79ac444c3621370da955e9?s=40&d=identicon",
+                        "is_invitation_pending": false,
+                        "groups": [
+                            1,
+                            2,
+                            3
+                        ],
+                        "id": 1,
+                        "name": "redash-admin",
+                        "created_at": "2021-08-13T13:39:43.984Z",
+                        "disabled_at": null,
+                        "is_email_verified": true,
+                        "active_at": "2021-08-16T11:34:02Z",
+                        "email": "user@mail.com"
+                    },
+                    "created_at": "2021-08-16T10:04:17.249Z",
+                    "latest_query_data_id": null,
+                    "schedule": null,
+                    "description": null,
+                    "tags": [],
+                    "updated_at": "2021-08-16T11:08:31.451Z",
+                    "last_modified_by": {
+                        "auth_type": "password",
+                        "is_disabled": false,
+                        "updated_at": "2021-08-16T11:34:07.252Z",
+                        "profile_image_url": "https://www.gravatar.com/avatar/6ad193f57f79ac444c3621370da955e9?s=40&d=identicon",
+                        "is_invitation_pending": false,
+                        "groups": [
+                            1,
+                            2,
+                            3
+                        ],
+                        "id": 1,
+                        "name": "redash-admin",
+                        "created_at": "2021-08-13T13:39:43.984Z",
+                        "disabled_at": null,
+                        "is_email_verified": true,
+                        "active_at": "2021-08-16T11:34:02Z",
+                        "email": "user@mail.com"
+                    },
+                    "options": {
+                        "parameters": [
+                            {
+                                "name": "timestamp",
+                                "title": "Operation datetime",
+                                "value": "d_today",
+                                "parentQueryId": 6,
+                                "type": "datetime-range",
+                                "locals": []
+                            },
+                            {
+                                "name": "request_id",
+                                "title": "Request ID",
+                                "value": "*",
+                                "parentQueryId": 6,
+                                "type": "text",
+                                "locals": []
+                            },
+                            {
+                                "name": "name",
+                                "title": "DB event name",
+                                "value": "*",
+                                "parentQueryId": 6,
+                                "type": "text",
+                                "locals": []
+                            },
+                            {
+                                "name": "user_name",
+                                "title": "User",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            },
+                            {
+                                "name": "action",
+                                "title": "Event name ",
+                                "multiValuesOptions": {
+                                    "prefix": "'",
+                                    "separator": ",",
+                                    "suffix": "'"
+                                },
+                                "value": [
+                                    "( All values )"
+                                ],
+                                "queryId": 2,
+                                "parentQueryId": 6,
+                                "type": "query",
+                                "locals": []
+                            },
+                            {
+                                "name": "step",
+                                "title": "Operation steps",
+                                "multiValuesOptions": {
+                                    "prefix": "'",
+                                    "separator": ",",
+                                    "suffix": "'"
+                                },
+                                "value": [
+                                    "( All values )"
+                                ],
+                                "queryId": 1,
+                                "parentQueryId": 6,
+                                "type": "query",
+                                "locals": []
+                            },
+                            {
+                                "name": "table_name",
+                                "title": "Entity name",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            },
+                            {
+                                "name": "row_id",
+                                "title": "Object ID",
+                                "value": "*",
+                                "parentQueryId": 6,
+                                "type": "text",
+                                "locals": []
+                            },
+                            {
+                                "name": "source_system",
+                                "multiValuesOptions": {
+                                    "prefix": "'",
+                                    "separator": ",",
+                                    "suffix": "'"
+                                },
+                                "global": false,
+                                "value": [
+                                    "( All values )"
+                                ],
+                                "queryId": 3,
+                                "parentQueryId": 6,
+                                "title": "BP call system",
+                                "type": "query",
+                                "locals": []
+                            },
+                            {
+                                "name": "source_business_process",
+                                "title": "Business-process name",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            },
+                            {
+                                "name": "source_business_process_definition_id",
+                                "title": "Business-process definition ID",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            },
+                            {
+                                "name": "source_business_process_instance_id",
+                                "title": "Business-process instance ID",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            },
+                            {
+                                "name": "source_business_activity",
+                                "title": "Business-process activity name",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            },
+                            {
+                                "name": "source_business_activity_id",
+                                "title": "Business-process activity ID",
+                                "global": false,
+                                "value": "*",
+                                "locals": [],
+                                "type": "text",
+                                "parentQueryId": 6
+                            }
+                        ]
+                    },
+                    "is_safe": false,
+                    "version": 1,
+                    "query_hash": "ea892a8228a4ef4163b47c4830cbb36c",
+                    "is_archived": false,
+                    "query": "SELECT\n    timestamp as \"Operation datetime\",\n    request_id as \"Request ID\",\n    name as \"DB event name\",\n    application_name as \"Application\",\n    user_keycloak_id as \"User ID\",\n    user_name as \"User\",\n    action as \"Event name\",\n    step as \"Operation steps\",\n    tablename as \"Entity name\",\n    row_id as \"Object ID\",\n    translate(fields, '[]\"', '') as \"Object fields\",\n    source_system as \"System name\",\n    source_application as \"Application name\",\n    source_business_process as \"Business-process name\",\n    source_business_process_definition_id as \"Business-process definition ID\",\n    source_business_process_instance_id as \"Business-process instance ID\",\n    source_business_activity as \"Business-process activity name\",\n    source_business_activity_id as \"Business-process activity ID\"\nFROM audit_event_user_action_v\nWHERE timestamp BETWEEN '{{ timestamp.start }}' AND '{{ timestamp.end }}'\n    AND request_id ~* replace(regexp_replace('{{ request_id }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND name ~* replace(regexp_replace('{{ name }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND ( '( All values )' IN ({{ action }})   OR action IN ({{action}}) )\n    AND coalesce(user_name, 'null') ~* replace(regexp_replace('{{ user_name }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND ( '( All values )' IN ({{ step }}) OR step IN ({{step}}) )\n    AND coalesce(tablename, 'null') ~* replace(regexp_replace('{{ table_name }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND coalesce(row_id, 'null') ~* replace(regexp_replace('{{ row_id }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND ( '( All values )' IN ({{source_system}}) OR source_system IN ({{source_system}}) )\n    AND coalesce(source_business_process, 'null') ~* replace(regexp_replace('{{ source_business_process }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND coalesce(source_business_process_definition_id, 'null') ~* replace(regexp_replace('{{ source_business_process_definition_id }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND coalesce(source_business_process_instance_id, 'null') ~* replace(regexp_replace('{{ source_business_process_instance_id }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND coalesce(source_business_activity, 'null') ~* replace(regexp_replace('{{ source_business_activity }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\n    AND coalesce(source_business_activity_id, 'null') ~* replace(regexp_replace('{{ source_business_activity_id }}', '([()+.?[\\\\\\]])', '\\\\\\1', 'g'), '*', '.*')\nORDER BY timestamp DESC\n",
+                    "is_draft": false,
+                    "id": 6,
+                    "data_source_id": 1,
+                    "name": "User event audit"
+                },
+                "type": "TABLE",
+                "options": {
+                    "itemsPerPage": 25,
+                    "columns": [
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "Operation datetime",
+                            "title": "Operation datetime",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "right",
+                            "imageHeight": "",
+                            "order": 100000,
+                            "displayAs": "datetime",
+                            "dateTimeFormat": "DD/MM/YY HH:mm",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "datetime",
+                            "highlightLinks": false
+                        },
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "Request ID",
+                            "title": "Request ID",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "left",
+                            "imageHeight": "",
+                            "order": 100001,
+                            "displayAs": "string",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "string",
+                            "highlightLinks": false
+                        },
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "DB event name",
+                            "title": "DB event name",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "left",
+                            "imageHeight": "",
+                            "order": 100002,
+                            "displayAs": "string",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "string",
+                            "highlightLinks": false
+                        },
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "Application",
+                            "title": "Application",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "left",
+                            "imageHeight": "",
+                            "order": 100003,
+                            "displayAs": "string",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "string",
+                            "highlightLinks": false
+                        },
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "User ID",
+                            "title": "User ID",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "left",
+                            "imageHeight": "",
+                            "order": 100004,
+                            "displayAs": "string",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "string",
+                            "highlightLinks": false
+                        },
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "User",
+                            "title": "User",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "left",
+                            "imageHeight": "",
+                            "order": 100005,
+                            "displayAs": "string",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "string",
+                            "highlightLinks": false
+                        },
+                        {
+                            "linkUrlTemplate": "{{ @ }}",
+                            "name": "Event name",
+                            "title": "Event name",
+                            "imageUrlTemplate": "{{ @ }}",
+                            "linkOpenInNewTab": true,
+                            "linkTextTemplate": "{{ @ }}",
+                            "allowSearch": false,
+                            "allowHTML": true,
+                            "imageTitleTemplate": "{{ @ }}",
+                            "imageWidth": "",
+                            "visible": true,
+                            "alignContent": "left",
+                            "imageHeight": "",
+                            "order": 100006,
+                            "displayAs": "string",
+                            "linkTitleTemplate": "{{ @ }}",
+                            "booleanValues": [
+                                "false",
+                                "true"
+                            ],
+                            "type": "string",
+                            "highlightLinks": false
+                        }
+                    ]
+                },
+                "name": "Table"
+            },
+            "text": "",
+            "created_at": "2021-08-16T10:57:43.914Z",
+            "updated_at": "2021-08-16T11:01:35.741Z",
+            "options": {
+                "parameterMappings": {
+                    "source_business_activity": {
+                        "type": "dashboard-level",
+                        "mapTo": "source_business_activity",
+                        "name": "source_business_activity",
+                        "value": null,
+                        "title": ""
+                    },
+                    "source_business_process_instance_id": {
+                        "type": "dashboard-level",
+                        "mapTo": "source_business_process_instance_id",
+                        "name": "source_business_process_instance_id",
+                        "value": null,
+                        "title": ""
+                    },
+                    "name": {
+                        "type": "dashboard-level",
+                        "mapTo": "name",
+                        "name": "name",
+                        "value": null,
+                        "title": ""
+                    },
+                    "source_business_process_definition_id": {
+                        "type": "dashboard-level",
+                        "mapTo": "source_business_process_definition_id",
+                        "name": "source_business_process_definition_id",
+                        "value": null,
+                        "title": ""
+                    },
+                    "source_system": {
+                        "type": "dashboard-level",
+                        "mapTo": "source_system",
+                        "name": "source_system",
+                        "value": null,
+                        "title": ""
+                    },
+                    "timestamp": {
+                        "type": "dashboard-level",
+                        "mapTo": "timestamp",
+                        "name": "timestamp",
+                        "value": null,
+                        "title": ""
+                    },
+                    "step": {
+                        "type": "dashboard-level",
+                        "mapTo": "step",
+                        "name": "step",
+                        "value": null,
+                        "title": ""
+                    },
+                    "table_name": {
+                        "type": "dashboard-level",
+                        "mapTo": "table_name",
+                        "name": "table_name",
+                        "value": null,
+                        "title": ""
+                    },
+                    "source_business_process": {
+                        "type": "dashboard-level",
+                        "mapTo": "source_business_process",
+                        "name": "source_business_process",
+                        "value": null,
+                        "title": ""
+                    },
+                    "request_id": {
+                        "type": "dashboard-level",
+                        "mapTo": "request_id",
+                        "name": "request_id",
+                        "value": null,
+                        "title": ""
+                    },
+                    "action": {
+                        "type": "dashboard-level",
+                        "mapTo": "action",
+                        "name": "action",
+                        "value": null,
+                        "title": ""
+                    },
+                    "row_id": {
+                        "type": "dashboard-level",
+                        "mapTo": "row_id",
+                        "name": "row_id",
+                        "value": null,
+                        "title": ""
+                    },
+                    "source_business_activity_id": {
+                        "type": "dashboard-level",
+                        "mapTo": "source_business_activity_id",
+                        "name": "source_business_activity_id",
+                        "value": null,
+                        "title": ""
+                    },
+                    "user_name": {
+                        "type": "dashboard-level",
+                        "mapTo": "user_name",
+                        "name": "user_name",
+                        "value": null,
+                        "title": ""
+                    }
+                },
+                "isHidden": false,
+                "position": {
+                    "autoHeight": false,
+                    "sizeX": 6,
+                    "sizeY": 14,
+                    "maxSizeY": 1000,
+                    "maxSizeX": 6,
+                    "minSizeY": 1,
+                    "minSizeX": 2,
+                    "col": 0,
+                    "row": 0
+                }
+            },
+            "dashboard_id": 2,
+            "width": 1,
+            "id": 3
+        }
+    ],
+    "dashboard_filters_enabled": true
+}
